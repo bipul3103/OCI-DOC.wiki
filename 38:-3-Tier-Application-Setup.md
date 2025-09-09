@@ -65,6 +65,23 @@ Now we will error logs we will enter time 90 days --> access logs select all typ
 
 <img width="959" height="212" alt="image" src="https://github.com/user-attachments/assets/e2c2f527-ba66-4345-ba26-fe6a97af73f7" />
 
+Now we have to configure it open the load balancer we created --> when we hit the website http://150.230.173.12 it asks to listen on port 80 and redirect the traffic to backend set --> In backend set there is backend running on port 5000 --> Getting the error while opening the website --> Now check the connectivity from web tier to application tier --> Now go the ingress rule of subnet-lb security rules --> In in ingress rule of subnet-lb sl the tcp 80 port and cidr 0.0.0.0/0 is allowed hence there is no issue from internet to take traffic --> The egress rule to send the traffic from web tier to app tier is also allowed  
+
+<img width="959" height="380" alt="image" src="https://github.com/user-attachments/assets/71a73544-acf3-4b29-a19d-519b23ee7a6e" />
+
+<img width="958" height="293" alt="image" src="https://github.com/user-attachments/assets/7cbd467e-66e1-4848-ba3b-f3047db5286c" />
+
+<img width="959" height="298" alt="image" src="https://github.com/user-attachments/assets/c46e4c42-89ea-424d-93d8-e5ed8c722004" />
+
+<img width="959" height="269" alt="image" src="https://github.com/user-attachments/assets/e3305d02-e138-4240-93d7-8fd2b6b8b729" />
+
+<img width="962" height="365" alt="image" src="https://github.com/user-attachments/assets/1c50f851-af38-4278-8847-b85cf2bfc118" />
+
+<img width="975" height="454" alt="image" src="https://github.com/user-attachments/assets/26223a9d-2105-48ad-8625-530e7b828c6d" />
+
+
+
+
 
 
 
