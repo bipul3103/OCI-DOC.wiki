@@ -65,7 +65,7 @@ Now we will error logs we will enter time 90 days --> access logs select all typ
 
 <img width="959" height="212" alt="image" src="https://github.com/user-attachments/assets/e2c2f527-ba66-4345-ba26-fe6a97af73f7" />
 
-Now we have to configure it open the load balancer we created --> when we hit the website http://150.230.173.12 it asks to listen on port 80 and redirect the traffic to backend set --> In backend set there is backend running on port 5000 --> Getting the error while opening the website --> Now check the connectivity from web tier to application tier --> Now go the ingress rule of subnet-lb security rules --> In in ingress rule of subnet-lb sl the tcp 80 port and cidr 0.0.0.0/0 is allowed hence there is no issue from internet to take traffic --> The egress rule to send the traffic from web tier to app tier is also allowed  --> Now we have to go the app layer --> Now go to subnet-app security rules --> Add the ingress rule in subnet-app with CIDR of subnet-lb and 5000 port --> check the egress rule too of subnet-app all ports are allowed to send traffic to DB --> No go to the subnet-db to see whether the  subnet-db is listening on port 1522 or not --> hence added the rule cidr 172.16.2.0/24 of subnet app and added the port 1522 --> 
+Now we have to configure it open the load balancer we created --> when we hit the website http://150.230.173.12 it asks to listen on port 80 and redirect the traffic to backend set --> In backend set there is backend running on port 5000 --> Getting the error while opening the website --> Now check the connectivity from web tier to application tier --> Now go the ingress rule of subnet-lb security rules --> In in ingress rule of subnet-lb sl the tcp 80 port and cidr 0.0.0.0/0 is allowed hence there is no issue from internet to take traffic --> The egress rule to send the traffic from web tier to app tier is also allowed  --> Now we have to go the app layer --> Now go to subnet-app security rules --> Add the ingress rule in subnet-app with CIDR of subnet-lb and 5000 port --> check the egress rule too of subnet-app all ports are allowed to send traffic to DB --> No go to the subnet-db to see whether the  subnet-db is listening on port 1522 or not --> hence added the rule cidr 172.16.2.0/24 of subnet app and added the port 1522 --> now the load balancer health is ok -->  Now the app is running well on the lb ip and port -->  
 
 <img width="959" height="380" alt="image" src="https://github.com/user-attachments/assets/71a73544-acf3-4b29-a19d-519b23ee7a6e" />
 
@@ -89,6 +89,9 @@ Now we have to configure it open the load balancer we created --> when we hit th
 
 <img width="959" height="430" alt="image" src="https://github.com/user-attachments/assets/ae8abf6b-53b9-4081-801c-40a41235f61a" />
 
+<img width="959" height="402" alt="image" src="https://github.com/user-attachments/assets/178c8e23-96cc-4ab6-8193-702a1b1788d9" />
+
+<img width="957" height="316" alt="image" src="https://github.com/user-attachments/assets/f4843f80-2766-4594-bef3-c23370a12d25" />
 
 
 
