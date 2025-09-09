@@ -35,13 +35,38 @@ The website is not opening as it doesn't have public ip --> Now to resolve the i
 
 <img width="956" height="359" alt="image" src="https://github.com/user-attachments/assets/45bbaa9c-e2a9-49a3-8b68-4c6c3e5309df" />
 
-Now we will move to next --> there are 2 options Weighted round robin and Least connections in 97% cases Weighted round robin is used --> select Weighted round robin amazon-compute and select instance amazon2 --> 
+Now we will move to next --> there are 2 options Weighted round robin and Least connections in 97% cases Weighted round robin is used --> select Weighted round robin amazon-compute and select instance amazon2 --> Now select the port 5000 instead of port 80 to make the website more secure --> Now we will choose the port 80 for TCP for health checkup if we will go for http it will go to layer 7 we need it to be a checkup till layer 4 --> Now we have to select the backend --> amazon2lb-backend and the for security list always select manually option -->  for Session persistence select  Disable session persistence 
 
 <img width="957" height="389" alt="image" src="https://github.com/user-attachments/assets/01b96b54-824a-49b2-92f0-192a3dcc6ede" />
 
 <img width="925" height="146" alt="image" src="https://github.com/user-attachments/assets/d6784c63-0f24-46a4-a7ff-3290d50c846b" />
 
 <img width="959" height="418" alt="image" src="https://github.com/user-attachments/assets/d4032700-3b48-4134-a0f4-33d57bc9c7f7" />
+
+<img width="952" height="200" alt="image" src="https://github.com/user-attachments/assets/2277fb3c-ecda-4645-a3ca-a6d078f85326" />
+
+<img width="953" height="172" alt="image" src="https://github.com/user-attachments/assets/2e64d5b0-34eb-4714-8fa2-12be328cf85d" />
+
+<img width="953" height="301" alt="image" src="https://github.com/user-attachments/assets/b8028129-9614-4167-99c4-0b00969708bc" />
+
+Now we have to configure the listener --> give name and select http as we are working on 80 port 
+
+<img width="969" height="420" alt="image" src="https://github.com/user-attachments/assets/37309f10-7d45-4080-bfa7-753c00fff56f" />
+
+Now we will error logs we will enter time 90 days --> access logs select all type of logs time 90 days --> Next we are creating it --> 
+
+<img width="936" height="323" alt="image" src="https://github.com/user-attachments/assets/ed569bda-c960-45bc-913a-3697fec7ed60" />
+
+<img width="951" height="297" alt="image" src="https://github.com/user-attachments/assets/fade8e90-d76b-43dc-a806-d9f9e1901ff7" />
+
+<img width="972" height="437" alt="image" src="https://github.com/user-attachments/assets/73c75ca0-d876-4d63-bc95-1b115530514a" />
+
+<img width="959" height="391" alt="image" src="https://github.com/user-attachments/assets/5ca29fa5-4d27-4bcb-af2b-d79a318d412b" />
+
+<img width="959" height="212" alt="image" src="https://github.com/user-attachments/assets/e2c2f527-ba66-4345-ba26-fe6a97af73f7" />
+
+
+
 
 
 
